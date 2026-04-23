@@ -1,0 +1,3008 @@
+[
+{
+    "id": 1,
+    "nome": "Eletroposto Shopping Boa Vista",
+    "endereco": "Rua do Giriquiti, 48 - Boa Vista",
+    "vagas_disponiveis": 2, 
+    "vagas_total": 4,
+    "potencia_kw": 50, 
+    "distancia_km": 1.2,
+    "coordenadas": {"lat": -8.0601, "lng": -34.8850}
+},
+{
+    "id": 2,
+    "nome": "Recarga Marco Zero",
+    "endereco": "Av. Alfredo Lisboa - Recife Antigo",
+    "vagas_disponiveis": 0, 
+    "vagas_total": 2,
+    "potencia_kw": 22, 
+    "distancia_km": 0.8,
+    "coordenadas": {"lat": -8.0633, "lng": -34.8711}
+},
+{
+    "id": 3,
+    "nome": "Hub Elétrico Derby",
+    "endereco": "Praça do Derby - Derby",
+    "vagas_disponiveis": 5, 
+    "vagas_total": 8,
+    "potencia": 150, 
+    "distancia_km": 2.5,
+    "coordenadas": {"lat": -8.0577, "lng": -34.8980}
+},
+{
+    "id": 4,
+    "nome": "Posto Shopping Paço Alfândega",
+    "endereco": "Rua da Alfândega, 35 - Recife",
+    "vagas_disponiveis": 1, 
+    "vagas_total": 3,
+    "potencia_kw": 50, 
+    "distancia_km": 0.5,
+    "coordenadas": {"lat": -8.0639, "lng": -34.8753}
+},
+{
+    "id": 5,
+    "nome": "Recarga Rápida Espinheiro",
+    "endereco": "Av. Conselheiro Aguiar (Simulada)",   
+    "vagas_disponiveis": 3, 
+    "vagas_total": 4,
+    "potencia_kw": 350, 
+    "distancia_km": 3.1,
+    "coordenadas": {"lat": -8.0450, "lng": -34.8753}
+},
+
+            {
+    "id": 6,
+    "nome": "Shopping Patteo Olinda",
+    "endereco": "Rua Eduardo de Moraes, s/n, Casa Caiada, Olinda - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 10.5,
+    "coordenadas": {"lat": -7.9972, "lng": -34.8415}
+  },
+  {
+    "id": 7,
+    "nome": "Posto Ipiranga - Av. Recife",
+    "endereco": "Av. Recife, 2500, Areias, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 6.2,
+    "coordenadas": {"lat": -8.0931, "lng": -34.9298}
+  },
+  {
+    "id": 8,
+    "nome": "Plaza Shopping",
+    "endereco": "Rua Dr. João Santos Filho, 255, Parnamirim, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 4.1,
+    "coordenadas": {"lat": -8.0321, "lng": -34.9061}
+  },
+  {
+    "id": 9,
+    "nome": "Shopping Guararapes",
+    "endereco": "Av. Barreto de Menezes, 800, Piedade, Jaboatão dos Guararapes - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 14.8,
+    "coordenadas": {"lat": -8.1691, "lng": -34.9197}
+  },
+  {
+    "id": 10,
+    "nome": "Posto BR - Boa Viagem",
+    "endereco": "Av. Boa Viagem, 1200, Boa Viagem, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 2.5,
+    "coordenadas": {"lat": -8.1250, "lng": -34.8980}
+  },
+
+{
+    "id": 11,
+    "nome": "Centro Comercial Camaragibe",
+    "endereco": "Av. Dr. Belmino Correia, 500, Centro, Camaragibe - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 12.3,
+    "coordenadas": {"lat": -8.0195, "lng": -34.9822}
+  },
+  {
+    "id": 12,
+    "nome": "Shopping Tacaruna",
+    "endereco": "Av. Gov. Agamenon Magalhães, 153, Santo Amaro, Recife - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 5.7,
+    "coordenadas": {"lat": -8.0378, "lng": -34.8722}
+  },
+  {
+    "id": 13,
+    "nome": "Posto Shell - Av. Norte",
+    "endereco": "Av. Norte Miguel Arraes de Alencar, 3000, Rosarinho, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 4.5,
+    "coordenadas": {"lat": -8.0355, "lng": -34.8950}
+  },
+  {
+    "id": 14,
+    "nome": "Real Hospital Português",
+    "endereco": "Av. Gov. Agamenon Magalhães, 4760, Paissandu, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 3,
+    "potencia_kw": 22,
+    "distancia_km": 3.2,
+    "coordenadas": {"lat": -8.0645, "lng": -34.8948}
+  },
+  {
+    "id": 15,
+    "nome": "Posto Ipiranga - Imbiribeira",
+    "endereco": "Av. Marechal Mascarenhas de Moraes, 2000, Imbiribeira, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 7.8,
+    "coordenadas": {"lat": -8.1122, "lng": -34.9085}
+  },
+  {
+    "id": 16,
+    "nome": "Shopping Costa Dourada",
+    "endereco": "Rod. PE-60, Km 3, s/n, Nossa Sra. do Ó, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 32.1,
+    "coordenadas": {"lat": -8.2878, "lng": -35.0324}
+  },
+  {
+    "id": 17,
+    "nome": "Paulista North Way Shopping",
+    "endereco": "Rodovia PE-15, 242, Centro, Paulista - PE",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 5,
+    "potencia_kw": 22,
+    "distancia_km": 18.5,
+    "coordenadas": {"lat": -7.9412, "lng": -34.8735}
+  },
+  {
+    "id": 18,
+    "nome": "Posto BR - Derby",
+    "endereco": "Praça do Derby, 50, Derby, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 2.1,
+    "coordenadas": {"lat": -8.0578, "lng": -34.8982}
+  },
+  {
+    "id": 19,
+    "nome": "RioMar Shopping Recife",
+    "endereco": "Av. República do Líbano, 251, Pina, Recife - PE",
+    "vagas_disponiveis": 8,
+    "vagas_totais": 12,
+    "potencia_kw": 22,
+    "distancia_km": 3.9,
+    "coordenadas": {"lat": -8.0855, "lng": -34.8911}
+  },
+  {
+    "id": 20,
+    "nome": "Posto Shell - Caxangá",
+    "endereco": "Av. Caxangá, 4500, Várzea, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 9.2,
+    "coordenadas": {"lat": -8.0465, "lng": -34.9458}
+  },
+  {
+    "id": 21,
+    "nome": "Posto Ipiranga - Av. Beberibe",
+    "endereco": "Av. Beberibe, 1200, Arruda, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 5.4,
+    "coordenadas": {"lat": -8.0261, "lng": -34.8912}
+  },
+  {
+    "id": 22,
+    "nome": "Extra Supermercado - Benfica",
+    "endereco": "Rua Benfica, 450, Madalena, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 3,
+    "potencia_kw": 11,
+    "distancia_km": 3.1,
+    "coordenadas": {"lat": -8.0535, "lng": -34.9078}
+  },
+  {
+    "id": 23,
+    "nome": "Posto Shell - Abdias de Carvalho",
+    "endereco": "Av. Eng. Abdias de Carvalho, 1000, Prado, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 4.8,
+    "coordenadas": {"lat": -8.0631, "lng": -34.9155}
+  },
+  {
+    "id": 24,
+    "nome": "Eletroposto UFPE - CTG",
+    "endereco": "Av. Arquitetura, s/n, Cidade Universitária, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 8.2,
+    "coordenadas": {"lat": -8.0519, "lng": -34.9510}
+  },
+  {
+    "id": 25,
+    "nome": "Shopping Costa Dourada - Lote B",
+    "endereco": "Rodovia PE-60, Km 3, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 31.5,
+    "coordenadas": {"lat": -8.2882, "lng": -35.0315}
+  },
+  {
+    "id": 26,
+    "nome": "Big Bompreço - Casa Forte",
+    "endereco": "Av. Dezessete de Agosto, 1000, Casa Forte, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 6.3,
+    "coordenadas": {"lat": -8.0388, "lng": -34.9194}
+  },
+  {
+    "id": 27,
+    "nome": "Mercado da Madalena",
+    "endereco": "Rua Real da Torre, s/n, Madalena, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 3.7,
+    "coordenadas": {"lat": -8.0552, "lng": -34.9065}
+  },
+  {
+    "id": 28,
+    "nome": "Posto BR - Av. Cruz Cabugá",
+    "endereco": "Av. Cruz Cabugá, 500, Santo Amaro, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 2.9,
+    "coordenadas": {"lat": -8.0488, "lng": -34.8778}
+  },
+  {
+    "id": 29,
+    "nome": "Eletroposto Jaboatão - Centro",
+    "endereco": "Rua Barão de Lucena, 120, Centro, Jaboatão dos Guararapes - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 17.4,
+    "coordenadas": {"lat": -8.1105, "lng": -35.0152}
+  },
+  {
+    "id": 30,
+    "nome": "Shopping Camará",
+    "endereco": "Rua Manoel Honorato da Costa, 555, Vila da Fábrica, Camaragibe - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 13.1,
+    "coordenadas": {"lat": -8.0188, "lng": -34.9775}
+  },
+  {
+    "id": 31,
+    "nome": "Posto Shell - Pina",
+    "endereco": "Av. Herculano Bandeira, 300, Pina, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 3.4,
+    "coordenadas": {"lat": -8.0892, "lng": -34.8845}
+  },
+  {
+    "id": 32,
+    "nome": "Assaí Atacadista - Imbiribeira",
+    "endereco": "Av. Mal. Mascarenhas de Moraes, 4000, Imbiribeira, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 9.5,
+    "coordenadas": {"lat": -8.1255, "lng": -34.9122}
+  },
+  {
+    "id": 33,
+    "nome": "Posto Ipiranga - Olinda Casa Caiada",
+    "endereco": "Av. Getúlio Vargas, 1400, Casa Caiada, Olinda - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 9.8,
+    "coordenadas": {"lat": -7.9912, "lng": -34.8395}
+  },
+  {
+    "id": 34,
+    "nome": "Aeroporto Internacional do Recife",
+    "endereco": "Praça Min. Salgado Filho, s/n, Ibura, Recife - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 11.2,
+    "coordenadas": {"lat": -8.1262, "lng": -34.9228}
+  },
+  {
+    "id": 35,
+    "nome": "Eletroposto São Lourenço",
+    "endereco": "Av. Dr. Francisco Correia, 400, Centro, São Lourenço da Mata - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 19.8,
+    "coordenadas": {"lat": -8.0015, "lng": -35.0185}
+  },
+  {
+    "id": 36,
+    "nome": "Posto BR - Av. Mascarenhas",
+    "endereco": "Av. Marechal Mascarenhas de Moraes, 3500, Imbiribeira, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 8.9,
+    "coordenadas": {"lat": -8.1188, "lng": -34.9142}
+  },
+  {
+    "id": 37,
+    "nome": "Eletroposto Shopping Boa Vista",
+    "endereco": "Rua do Giriquiti, 48, Boa Vista, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 1.5,
+    "coordenadas": {"lat": -8.0612, "lng": -34.8878}
+  },
+  {
+    "id": 38,
+    "nome": "Posto Shell - Abreu e Lima",
+    "endereco": "Rodovia BR-101, Km 50, Centro, Abreu e Lima - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 22.4,
+    "coordenadas": {"lat": -7.9122, "lng": -34.9015}
+  },
+  {
+    "id": 39,
+    "nome": "Carrefour Tower - Torre",
+    "endereco": "Rua José Bonifácio, 1315, Torre, Recife - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_kw": 4.2,
+    "coordenadas": {"lat": -8.0475, "lng": -34.9118}
+  },
+  {
+    "id": 40,
+    "nome": "Posto Ipiranga - Curado",
+    "endereco": "Rodovia BR-232, s/n, Curado, Jaboatão dos Guararapes - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 50,
+    "distancia_km": 12.1,
+    "coordenadas": {"lat": -8.0755, "lng": -34.9688}
+  },
+  {
+    "id": 41,
+    "nome": "Shopping North Way Paulista - B",
+    "endereco": "Rodovia PE-15, Centro, Paulista - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 11,
+    "distancia_km": 18.2,
+    "coordenadas": {"lat": -7.9425, "lng": -34.8722}
+  },
+  {
+    "id": 42,
+    "nome": "Eletroposto Porto de Galinhas Hub",
+    "endereco": "Rodovia PE-09, s/n, Ipojuca - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 55.0,
+    "coordenadas": {"lat": -8.5035, "lng": -35.0012}
+  },
+  {
+    "id": 43,
+    "nome": "Atacadão - Igarassu",
+    "endereco": "Rodovia BR-101 Norte, s/n, Igarassu - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 28.7,
+    "coordenadas": {"lat": -7.8322, "lng": -34.8911}
+  },
+  {
+    "id": 44,
+    "nome": "Posto Shell - Estância",
+    "endereco": "Av. Dr. José Rufino, 500, Estância, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 7.4,
+    "coordenadas": {"lat": -8.0845, "lng": -34.9312}
+  },
+  {
+    "id": 45,
+    "nome": "Ferreira Costa - Tamarineira",
+    "endereco": "Rua Cônego Barata, 275, Tamarineira, Recife - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 5.1,
+    "coordenadas": {"lat": -8.0315, "lng": -34.9002}
+  },
+  {
+    "id": 46,
+    "nome": "Posto BR - Prazeres",
+    "endereco": "Av. Ayrton Senna da Silva, 200, Piedade, Jaboatão - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 15.6,
+    "coordenadas": {"lat": -8.1712, "lng": -34.9185}
+  },
+  {
+    "id": 47,
+    "nome": "Eletroposto Casa Amarela",
+    "endereco": "Estrada do Arraial, 2500, Casa Amarela, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 6.8,
+    "coordenadas": {"lat": -8.0288, "lng": -34.9155}
+  },
+  {
+    "id": 48,
+    "nome": "Posto Ipiranga - Afogados",
+    "endereco": "Estrada dos Remédios, 1200, Afogados, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 4.9,
+    "coordenadas": {"lat": -8.0772, "lng": -34.9088}
+  },
+  {
+    "id": 49,
+    "nome": "Mercado Público de Peixinhos",
+    "endereco": "Av. Pres. Kennedy, s/n, Peixinhos, Olinda - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 7.1,
+    "coordenadas": {"lat": -8.0185, "lng": -34.8715}
+  },
+  {
+    "id": 50,
+    "nome": "Posto Shell - Dois Irmãos",
+    "endereco": "Av. da Recuperação, s/n, Dois Irmãos, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 3,
+    "potencia_kw": 50,
+    "distancia_km": 10.3,
+    "coordenadas": {"lat": -8.0145, "lng": -34.9412}
+  },
+  {
+    "id": 51,
+    "nome": "Shopping Difusora Hub (Base RMR)",
+    "endereco": "Av. Agamenon Magalhães, s/n, Maurício de Nassau (Teste RMR)",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 130.0,
+    "coordenadas": {"lat": -8.2831, "lng": -35.9722}
+  },
+  {
+    "id": 52,
+    "nome": "Posto BR - Espinheiro",
+    "endereco": "Rua da Hora, 150, Espinheiro, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 2.8,
+    "coordenadas": {"lat": -8.0442, "lng": -34.8955}
+  },
+  {
+    "id": 53,
+    "nome": "Sam's Club - Olinda",
+    "endereco": "Av. Getúlio Vargas, 100, Bairro Novo, Olinda - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 8.5,
+    "coordenadas": {"lat": -7.9985, "lng": -34.8422}
+  },
+  {
+    "id": 54,
+    "nome": "Posto Ipiranga - Jaqueira",
+    "endereco": "Rua do Futuro, 400, Jaqueira, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 3.9,
+    "coordenadas": {"lat": -8.0372, "lng": -34.9015}
+  },
+  {
+    "id": 55,
+    "nome": "Condomínio Empresarial Queiroz Galvão",
+    "endereco": "Rua Padre Carapuceiro, 850, Boa Viagem, Recife - PE",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 10,
+    "potencia_kw": 22,
+    "distancia_km": 1.4,
+    "coordenadas": {"lat": -8.1182, "lng": -34.9032}
+  },
+  {
+    "id": 56,
+    "nome": "Posto Shell - San Martin",
+    "endereco": "Av. Gen. San Martin, 1500, San Martin, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 6.7,
+    "coordenadas": {"lat": -8.0688, "lng": -34.9285}
+  },
+  {
+    "id": 57,
+    "nome": "Supermercado Mateus - Areias",
+    "endereco": "Av. Recife, 3000, Areias, Recife - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 7.2,
+    "coordenadas": {"lat": -8.0945, "lng": -34.9322}
+  },
+  {
+    "id": 58,
+    "nome": "Eletroposto Moreno Centro",
+    "endereco": "Av. Sofrônio Portela, s/n, Centro, Moreno - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 28.5,
+    "coordenadas": {"lat": -8.1155, "lng": -35.0888}
+  },
+  {
+    "id": 59,
+    "nome": "Posto BR - Varadouro",
+    "endereco": "Av. Sigismundo Gonçalves, s/n, Varadouro, Olinda - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 6.5,
+    "coordenadas": {"lat": -8.0165, "lng": -34.8512}
+  },
+  {
+    "id": 60,
+    "nome": "Shopping Patteo - Piso L3",
+    "endereco": "Rua Eduardo de Moraes, Olinda - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 10.4,
+    "coordenadas": {"lat": -7.9975, "lng": -34.8412}
+  },
+  {
+    "id": 61,
+    "nome": "Posto Ipiranga - Beira Rio",
+    "endereco": "Av. Beira Rio, 500, Madalena, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 3.0,
+    "coordenadas": {"lat": -8.0515, "lng": -34.9012}
+  },
+  {
+    "id": 62,
+    "nome": "Walmart - Derby",
+    "endereco": "Rua Feliciano Gomes, 45, Derby, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 2.3,
+    "coordenadas": {"lat": -8.0565, "lng": -34.8995}
+  },
+  {
+    "id": 63,
+    "nome": "Posto Shell - Iputinga",
+    "endereco": "Av. Caxangá, 2500, Iputinga, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 6.1,
+    "coordenadas": {"lat": -8.0495, "lng": -34.9272}
+  },
+  {
+    "id": 64,
+    "nome": "Hospital das Clínicas UFPE",
+    "endereco": "Av. Prof. Moraes Rego, s/n, Cidade Universitária, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 8.5,
+    "coordenadas": {"lat": -8.0478, "lng": -34.9535}
+  },
+  {
+    "id": 65,
+    "nome": "Posto BR - Rosarinho",
+    "endereco": "Av. Santos Dumont, 800, Rosarinho, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 4.7,
+    "coordenadas": {"lat": -8.0335, "lng": -34.8985}
+  },
+  {
+    "id": 66,
+    "nome": "Shopping Recife - Estacionamento D",
+    "endereco": "Rua Padre Carapuceiro, 777, Boa Viagem, Recife - PE",
+    "vagas_disponiveis": 6,
+    "vagas_totais": 8,
+    "potencia_kw": 22,
+    "distancia_km": 1.2,
+    "coordenadas": {"lat": -8.1195, "lng": -34.9045}
+  },
+  {
+    "id": 67,
+    "nome": "Posto Shell - Av. Sul",
+    "endereco": "Av. Sul Gov. Cid Sampaio, 1200, São José, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 3.8,
+    "coordenadas": {"lat": -8.0755, "lng": -34.8895}
+  },
+  {
+    "id": 68,
+    "nome": "Eletroposto Cabo Centro",
+    "endereco": "Rua Vigário João Batista, s/n, Centro, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 34.2,
+    "coordenadas": {"lat": -8.2865, "lng": -35.0355}
+  },
+  {
+    "id": 69,
+    "nome": "Posto Ipiranga - Setúbal",
+    "endereco": "Rua Sá e Souza, 500, Setúbal, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 3.1,
+    "coordenadas": {"lat": -8.1388, "lng": -34.9055}
+  },
+  {
+    "id": 70,
+    "nome": "Empresarial Charles Darwin",
+    "endereco": "Av. Gov. Agamenon Magalhães, 4779, Ilha do Leite, Recife - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 5,
+    "potencia_kw": 22,
+    "distancia_km": 2.9,
+    "coordenadas": {"lat": -8.0652, "lng": -34.8942}
+  },
+  {
+    "id": 71,
+    "nome": "Paço Alfândega - Bairro do Recife",
+    "endereco": "Rua da Alfândega, 35, Recife Antigo, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 0.5,
+    "coordenadas": {"lat": -8.0639, "lng": -34.8718}
+  },
+  {
+    "id": 72,
+    "nome": "Posto Shell - Marco Zero",
+    "endereco": "Av. Alfredo Lisboa, s/n, Recife Antigo, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 0.8,
+    "coordenadas": {"lat": -8.0622, "lng": -34.8711}
+  },
+  {
+    "id": 73,
+    "nome": "Mercado da Encruzilhada",
+    "endereco": "Rua Dr. José Maria, s/n, Encruzilhada, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 3.4,
+    "coordenadas": {"lat": -8.0385, "lng": -34.8878}
+  },
+  {
+    "id": 74,
+    "nome": "Posto BR - Av. Rui Barbosa",
+    "endereco": "Av. Rui Barbosa, 1100, Graças, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 50,
+    "distancia_km": 2.7,
+    "coordenadas": {"lat": -8.0465, "lng": -34.8992}
+  },
+  {
+    "id": 75,
+    "nome": "Parque Dona Lindu - Eletroponto",
+    "endereco": "Av. Boa Viagem, s/n, Boa Viagem, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 4.5,
+    "coordenadas": {"lat": -8.1415, "lng": -34.9042}
+  },
+  {
+    "id": 76,
+    "nome": "Posto Ipiranga - Bairro Novo",
+    "endereco": "Av. Getúlio Vargas, 1800, Bairro Novo, Olinda - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 50,
+    "distancia_km": 9.2,
+    "coordenadas": {"lat": -7.9945, "lng": -34.8385}
+  },
+  {
+    "id": 77,
+    "nome": "Sítio Histórico - Olinda Centro",
+    "endereco": "Praça do Carmo, s/n, Carmo, Olinda - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 7.8,
+    "coordenadas": {"lat": -8.0135, "lng": -34.8488}
+  },
+  {
+    "id": 78,
+    "nome": "Big Bompreço - Caxangá",
+    "endereco": "Av. Caxangá, 3800, Iputinga, Recife - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 8.1,
+    "coordenadas": {"lat": -8.0468, "lng": -34.9385}
+  },
+  {
+    "id": 79,
+    "nome": "Posto Shell - Av. Dois Rios",
+    "endereco": "Av. Dois Rios, 1000, Ibura, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 12.5,
+    "coordenadas": {"lat": -8.1185, "lng": -34.9355}
+  },
+  {
+    "id": 80,
+    "nome": "Shopping Metropolitano (Jaboatão)",
+    "endereco": "Rodovia BR-101 Sul, Km 15, Prazeres, Jaboatão - PE",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 8,
+    "potencia_kw": 22,
+    "distancia_km": 18.2,
+    "coordenadas": {"lat": -8.1812, "lng": -34.9315}
+  },
+  {
+    "id": 81,
+    "nome": "Posto BR - Pina",
+    "endereco": "Av. Eng. Domingos Ferreira, 200, Pina, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 3.2,
+    "coordenadas": {"lat": -8.0945, "lng": -34.8862}
+  },
+  {
+    "id": 82,
+    "nome": "Atacadão - Olinda",
+    "endereco": "Av. Pan Nordestina, 1500, Varadouro, Olinda - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 11,
+    "distancia_km": 6.7,
+    "coordenadas": {"lat": -8.0122, "lng": -34.8615}
+  },
+  {
+    "id": 83,
+    "nome": "Posto Ipiranga - Arruda",
+    "endereco": "Av. Beberibe, 2100, Arruda, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 5.9,
+    "coordenadas": {"lat": -8.0215, "lng": -34.8918}
+  },
+  {
+    "id": 84,
+    "nome": "Empresarial Rio Mar Trade Center",
+    "endereco": "Av. República do Líbano, 251, Pina, Recife - PE",
+    "vagas_disponiveis": 10,
+    "vagas_totais": 15,
+    "potencia_kw": 22,
+    "distancia_km": 3.8,
+    "coordenadas": {"lat": -8.0862, "lng": -34.8915}
+  },
+  {
+    "id": 85,
+    "nome": "Posto Shell - Derby Central",
+    "endereco": "Rua Joaquim Nabuco, 10, Derby, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 2.2,
+    "coordenadas": {"lat": -8.0572, "lng": -34.8972}
+  },
+  {
+    "id": 86,
+    "nome": "Eletroposto Camaragibe - Timbi",
+    "endereco": "Rua Eliza Cabral de Souza, s/n, Timbi, Camaragibe - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 14.5,
+    "coordenadas": {"lat": -8.0225, "lng": -34.9855}
+  },
+  {
+    "id": 87,
+    "nome": "Posto BR - Abdias",
+    "endereco": "Av. Eng. Abdias de Carvalho, 2500, Totó, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 8.1,
+    "coordenadas": {"lat": -8.0782, "lng": -34.9388}
+  },
+  {
+    "id": 88,
+    "nome": "Supermercado Soberane - Casa Forte",
+    "endereco": "Praça de Casa Forte, 150, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 6.5,
+    "coordenadas": {"lat": -8.0385, "lng": -34.9182}
+  },
+  {
+    "id": 89,
+    "nome": "Posto Shell - Av. João de Barros",
+    "endereco": "Av. João de Barros, 1500, Santo Amaro, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 3.1,
+    "coordenadas": {"lat": -8.0435, "lng": -34.8865}
+  },
+  {
+    "id": 90,
+    "nome": "Parque da Jaqueira - Área Sul",
+    "endereco": "Av. Rui Barbosa, s/n, Jaqueira, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 3.7,
+    "coordenadas": {"lat": -8.0375, "lng": -34.9018}
+  },
+  {
+    "id": 91,
+    "nome": "Posto Ipiranga - BR 101 Norte",
+    "endereco": "Rodovia BR-101, s/n, Guabiraba, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 15.2,
+    "coordenadas": {"lat": -7.9515, "lng": -34.9185}
+  },
+  {
+    "id": 92,
+    "nome": "Atacadão - Prazeres",
+    "endereco": "Estrada da Batalha, 1200, Jaboatão dos Guararapes - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 16.8,
+    "coordenadas": {"lat": -8.1585, "lng": -34.9192}
+  },
+  {
+    "id": 93,
+    "nome": "Posto Shell - Peixinhos",
+    "endereco": "Av. Pres. Kennedy, 2500, Peixinhos, Olinda - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 7.9,
+    "coordenadas": {"lat": -8.0145, "lng": -34.8725}
+  },
+  {
+    "id": 94,
+    "nome": "Eletroposto Mercado da Madalena",
+    "endereco": "Rua Real da Torre, 100, Madalena, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 3.5,
+    "coordenadas": {"lat": -8.0555, "lng": -34.9062}
+  },
+  {
+    "id": 95,
+    "nome": "Posto BR - Av. Norte Rosarinho",
+    "endereco": "Av. Norte Miguel Arraes, 2800, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 4.2,
+    "coordenadas": {"lat": -8.0372, "lng": -34.8945}
+  },
+  {
+    "id": 96,
+    "nome": "Shopping Boa Vista - Deck Sul",
+    "endereco": "Rua do Hospício, 600, Boa Vista, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 1.7,
+    "coordenadas": {"lat": -8.0605, "lng": -34.8872}
+  },
+  {
+    "id": 97,
+    "nome": "Posto Shell - San Martin (Oeste)",
+    "endereco": "Rua Gen. San Martin, 2200, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 7.4,
+    "coordenadas": {"lat": -8.0715, "lng": -34.9312}
+  },
+  {
+    "id": 98,
+    "nome": "Eletroposto UFPE - Reitoria",
+    "endereco": "Av. Prof. Moraes Rego, s/n, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 8.7,
+    "coordenadas": {"lat": -8.0505, "lng": -34.9525}
+  },
+  {
+    "id": 99,
+    "nome": "Posto Ipiranga - Imbiribeira Norte",
+    "endereco": "Av. Mal. Mascarenhas de Moraes, 500, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 6.1,
+    "coordenadas": {"lat": -8.1012, "lng": -34.8995}
+  },
+  {
+    "id": 100,
+    "nome": "Eletroposto Hospital Jayme da Fonte",
+    "endereco": "Rua das Pernambucanas, 167, Graças, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 2.5,
+    "coordenadas": {"lat": -8.0532, "lng": -34.8965}
+  },
+  {
+    "id": 101,
+    "nome": "Posto BR - Pina Beira Mar",
+    "endereco": "Av. Boa Viagem, 100, Pina, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 3.0,
+    "coordenadas": {"lat": -8.0915, "lng": -34.8855}
+  },
+  {
+    "id": 102,
+    "nome": "Shopping Costa Dourada - Polo 3",
+    "endereco": "Rodovia PE-60, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 3,
+    "potencia_kw": 22,
+    "distancia_km": 32.5,
+    "coordenadas": {"lat": -8.2891, "lng": -35.0318}
+  },
+  {
+    "id": 103,
+    "nome": "Posto Shell - Abreu e Lima (BR-101)",
+    "endereco": "BR-101 Norte, Km 48, Abreu e Lima - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 23.1,
+    "coordenadas": {"lat": -7.9015, "lng": -34.9022}
+  },
+  {
+    "id": 104,
+    "nome": "Mercado de São José - Eletroponto",
+    "endereco": "Praça Dom Vital, s/n, São José, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 1.2,
+    "coordenadas": {"lat": -8.0672, "lng": -34.8775}
+  },
+  {
+    "id": 105,
+    "nome": "Posto Ipiranga - Av. Agamenon (Paissandu)",
+    "endereco": "Av. Gov. Agamenon Magalhães, 4000, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 3.0,
+    "coordenadas": {"lat": -8.0615, "lng": -34.8932}
+  },
+  {
+    "id": 106,
+    "nome": "Shopping Tacaruna - Piso E2",
+    "endereco": "Av. Agamenon Magalhães, 153, Recife - PE",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 5.8,
+    "coordenadas": {"lat": -8.0375, "lng": -34.8728}
+  },
+  {
+    "id": 107,
+    "nome": "Posto Shell - Av. Recife (Saída Sul)",
+    "endereco": "Av. Recife, 4000, Ipsep, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 8.5,
+    "coordenadas": {"lat": -8.1055, "lng": -34.9288}
+  },
+  {
+    "id": 108,
+    "nome": "Eletroposto Paulista Centro",
+    "endereco": "Rua Epitácio Pessoa, s/n, Centro, Paulista - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 19.5,
+    "coordenadas": {"lat": -7.9405, "lng": -34.8742}
+  },
+  {
+    "id": 109,
+    "nome": "Posto BR - Varzea (UFPE)",
+    "endereco": "Av. Arthur de Sá, 500, Cidade Universitária, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 8.4,
+    "coordenadas": {"lat": -8.0545, "lng": -34.9485}
+  },
+  {
+    "id": 110,
+    "nome": "Ferreira Costa - Imbiribeira",
+    "endereco": "Av. Mascarenhas de Moraes, 2967, Imbiribeira, Recife - PE",
+    "vagas_disponiveis": 8,
+    "vagas_totais": 10,
+    "potencia_kw": 22,
+    "distancia_km": 8.2,
+    "coordenadas": {"lat": -8.1155, "lng": -34.9125}
+  },
+  {
+    "id": 111,
+    "nome": "Posto Shell - Av. Conselheiro Aguiar",
+    "endereco": "Av. Conselheiro Aguiar, 3500, Boa Viagem, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 4.1,
+    "coordenadas": {"lat": -8.1255, "lng": -34.9015}
+  },
+  {
+    "id": 112,
+    "nome": "Eletroposto Shopping Camará - Piso L2",
+    "endereco": "Rua Manoel Honorato da Costa, Camaragibe - PE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 3,
+    "potencia_kw": 22,
+    "distancia_km": 13.4,
+    "coordenadas": {"lat": -8.0185, "lng": -34.9782}
+  },
+  {
+    "id": 113,
+    "nome": "Posto Ipiranga - Olinda Rio Doce",
+    "endereco": "Av. Cel. Frederico Lundgren, s/n, Rio Doce, Olinda - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 11.5,
+    "coordenadas": {"lat": -7.9715, "lng": -34.8212}
+  },
+  {
+    "id": 114,
+    "nome": "Posto BR - Caxangá (Parque)",
+    "endereco": "Av. Caxangá, 2000, Cordeiro, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 50,
+    "distancia_km": 5.4,
+    "coordenadas": {"lat": -8.0525, "lng": -34.9185}
+  },
+  {
+    "id": 115,
+    "nome": "Shopping Patteo Olinda - Estacionamento G3",
+    "endereco": "Rua Eduardo de Moraes, Olinda - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 10.6,
+    "coordenadas": {"lat": -7.9978, "lng": -34.8418}
+  },
+  {
+    "id": 116,
+    "nome": "Posto Shell - Av. Recife (Ipsep)",
+    "endereco": "Av. Recife, 3500, Ipsep, Recife - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 7.8,
+    "coordenadas": {"lat": -8.1022, "lng": -34.9295}
+  },
+  {
+    "id": 117,
+    "nome": "Eletroposto RioMar - Deck L4",
+    "endereco": "Av. República do Líbano, Pina, Recife - PE",
+    "vagas_disponiveis": 6,
+    "vagas_totais": 10,
+    "potencia_kw": 22,
+    "distancia_km": 3.9,
+    "coordenadas": {"lat": -8.0858, "lng": -34.8918}
+  },
+  {
+    "id": 118,
+    "nome": "Posto BR - Santo Amaro",
+    "endereco": "Av. Cruz Cabugá, 1000, Santo Amaro, Recife - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 3.5,
+    "coordenadas": {"lat": -8.0415, "lng": -34.8725}
+  },
+  {
+    "id": 119,
+    "nome": "Posto Ipiranga - Setúbal (Sul)",
+    "endereco": "Rua Sá e Souza, 1200, Setúbal, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 3.8,
+    "coordenadas": {"lat": -8.1455, "lng": -34.9085}
+  },
+  {
+    "id": 120,
+    "nome": "Shopping Plaza - Piso E3",
+    "endereco": "Rua Dr. João Santos Filho, Parnamirim, Recife - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 3,
+    "potencia_kw": 11,
+    "distancia_km": 4.3,
+    "coordenadas": {"lat": -8.0325, "lng": -34.9065}
+  },
+  {
+    "id": 121,
+    "nome": "Posto Ipiranga - Itapissuma",
+    "endereco": "Rodovia BR-101 Norte, Km 35, Itapissuma - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 42.0,
+    "coordenadas": {"lat": -7.7125, "lng": -34.8988}
+  },
+  {
+    "id": 122,
+    "nome": "Posto Shell - Goiana (Divisa)",
+    "endereco": "Rodovia BR-101 Norte, Km 5, Goiana - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 65.4,
+    "coordenadas": {"lat": -7.5582, "lng": -34.9312}
+  },
+  {
+    "id": 123,
+    "nome": "Eletroposto Alhandra - PB",
+    "endereco": "Rodovia BR-101, s/n, Alhandra - PB",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 88.2,
+    "coordenadas": {"lat": -7.4215, "lng": -34.9085}
+  },
+  {
+    "id": 124,
+    "nome": "Posto BR - Conde",
+    "endereco": "Rodovia BR-101, Km 90, Conde - PB",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 102.5,
+    "coordenadas": {"lat": -7.2855, "lng": -34.9122}
+  },
+  {
+    "id": 125,
+    "nome": "Manaíra Shopping",
+    "endereco": "Av. Flavio Ribeiro Coutinho, 805, Manaíra, João Pessoa - PB",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 122.1,
+    "coordenadas": {"lat": -7.0922, "lng": -34.8415}
+  },
+  {
+    "id": 126,
+    "nome": "Posto Shell - Tambaú",
+    "endereco": "Av. Alm. Tamandaré, 100, Tambaú, João Pessoa - PB",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 124.5,
+    "coordenadas": {"lat": -7.1188, "lng": -34.8255}
+  },
+  {
+    "id": 127,
+    "nome": "Posto Ipiranga - Cabedelo",
+    "endereco": "Rodovia BR-230, Km 10, Cabedelo - PB",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 135.0,
+    "coordenadas": {"lat": -7.0255, "lng": -34.8412}
+  },
+  {
+    "id": 128,
+    "nome": "Posto BR - Mamanguape",
+    "endereco": "Rodovia BR-101 Norte, s/n, Mamanguape - PB",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 50,
+    "distancia_km": 175.4,
+    "coordenadas": {"lat": -6.8322, "lng": -35.1215}
+  },
+  {
+    "id": 129,
+    "nome": "Graal - Paraíba (Fronteira RN)",
+    "endereco": "Rodovia BR-101 Norte, Km 1, Mataraca - PB",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 50,
+    "distancia_km": 205.0,
+    "coordenadas": {"lat": -6.5122, "lng": -35.0118}
+  },
+  {
+    "id": 130,
+    "nome": "Posto Shell - Canguaretama",
+    "endereco": "Rodovia BR-101 Sul, Canguaretama - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 225.8,
+    "coordenadas": {"lat": -6.3785, "lng": -35.1322}
+  },
+  {
+    "id": 131,
+    "nome": "Posto Ipiranga - Goianinha (Pipa Access)",
+    "endereco": "Rodovia BR-101 Sul, Goianinha - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 242.1,
+    "coordenadas": {"lat": -6.2655, "lng": -35.2155}
+  },
+  {
+    "id": 132,
+    "nome": "Posto BR - São José de Mipibu",
+    "endereco": "Rodovia BR-101 Sul, s/n, São José de Mipibu - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 268.4,
+    "coordenadas": {"lat": -6.0712, "lng": -35.2345}
+  },
+  {
+    "id": 133,
+    "nome": "Natal Shopping",
+    "endereco": "Av. Sen. Salgado Filho, 2234, Candelária, Natal - RN",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 288.1,
+    "coordenadas": {"lat": -5.8365, "lng": -35.2112}
+  },
+  {
+    "id": 134,
+    "nome": "Posto Shell - Ponta Negra",
+    "endereco": "Av. Eng. Roberto Freire, 3000, Ponta Negra, Natal - RN",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 285.5,
+    "coordenadas": {"lat": -5.8755, "lng": -35.1812}
+  },
+  {
+    "id": 135,
+    "nome": "Midway Mall",
+    "endereco": "Av. Bernardo Vieira, 3775, Tirol, Natal - RN",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 8,
+    "potencia_kw": 22,
+    "distancia_km": 292.4,
+    "coordenadas": {"lat": -5.8115, "lng": -35.2052}
+  },
+  {
+    "id": 136,
+    "nome": "Posto Ipiranga - Via Costeira",
+    "endereco": "Av. Sen. Dinarte Mariz, s/n, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 294.0,
+    "coordenadas": {"lat": -5.8422, "lng": -35.1785}
+  },
+  {
+    "id": 137,
+    "nome": "Posto BR - Natal Centro",
+    "endereco": "Av. Prudente de Morais, 1500, Tirol, Natal - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 293.2,
+    "coordenadas": {"lat": -5.8025, "lng": -35.2118}
+  },
+  {
+    "id": 138,
+    "nome": "Eletroposto Arena das Dunas",
+    "endereco": "Av. Prudente de Morais, s/n, Lagoa Nova, Natal - RN",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 290.1,
+    "coordenadas": {"lat": -5.8268, "lng": -35.2125}
+  },
+  {
+    "id": 139,
+    "nome": "Posto Shell - Parnamirim",
+    "endereco": "Rodovia BR-101 Sul, Km 12, Parnamirim - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 278.5,
+    "coordenadas": {"lat": -5.9185, "lng": -35.2712}
+  },
+  {
+    "id": 140,
+    "nome": "Partage Shopping Norte Natal",
+    "endereco": "Av. Dr. João Medeiros Filho, 2395, Potengi, Natal - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 302.4,
+    "coordenadas": {"lat": -5.7512, "lng": -35.2615}
+  },
+  {
+    "id": 141,
+    "nome": "Posto Ipiranga - Alecrim",
+    "endereco": "Av. Presidente Bandeira, 500, Alecrim, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 295.2,
+    "coordenadas": {"lat": -5.7955, "lng": -35.2218}
+  },
+  {
+    "id": 142,
+    "nome": "Supermercado Nordestão - Lagoa Nova",
+    "endereco": "Av. Sen. Salgado Filho, 1500, Lagoa Nova, Natal - RN",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 11,
+    "distancia_km": 291.8,
+    "coordenadas": {"lat": -5.8182, "lng": -35.2105}
+  },
+  {
+    "id": 143,
+    "nome": "Posto Shell - Rota do Sol",
+    "endereco": "Av. Dep. Márcio Marinho, s/n, Pirangi do Norte, Parnamirim - RN",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 275.4,
+    "coordenadas": {"lat": -5.9815, "lng": -35.1212}
+  },
+  {
+    "id": 144,
+    "nome": "Eletroposto Redinha - Mercado",
+    "endereco": "Av. João Medeiros Filho, s/n, Redinha, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 305.1,
+    "coordenadas": {"lat": -5.7555, "lng": -35.2185}
+  },
+  {
+    "id": 145,
+    "nome": "Posto BR - Aeroporto de Natal",
+    "endereco": "Av. Ruy Pereira dos Santos, s/n, São Gonçalo do Amarante - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 310.4,
+    "coordenadas": {"lat": -5.7688, "lng": -35.3662}
+  },
+  {
+    "id": 146,
+    "nome": "Praia Shopping",
+    "endereco": "Av. Eng. Roberto Freire, 8790, Ponta Negra, Natal - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 286.7,
+    "coordenadas": {"lat": -5.8712, "lng": -35.1788}
+  },
+  {
+    "id": 147,
+    "nome": "Posto Shell - BR 101 Parnamirim Centro",
+    "endereco": "Rodovia BR-101, Km 105, Parnamirim - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 279.2,
+    "coordenadas": {"lat": -5.9122, "lng": -35.2655}
+  },
+  {
+    "id": 148,
+    "nome": "Posto Ipiranga - Ribeira",
+    "endereco": "Av. Duque de Caxias, 150, Ribeira, Natal - RN",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 298.5,
+    "coordenadas": {"lat": -5.7788, "lng": -35.2012}
+  },
+  {
+    "id": 149,
+    "nome": "Shopping Via Direta",
+    "endereco": "Av. Sen. Salgado Filho, 2233, Lagoa Nova, Natal - RN",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 3,
+    "potencia_kw": 22,
+    "distancia_km": 289.4,
+    "coordenadas": {"lat": -5.8382, "lng": -35.2125}
+  },
+  {
+    "id": 150,
+    "nome": "Posto BR - Candelária",
+    "endereco": "Av. Prudentre de Morais, 4500, Candelária, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 287.8,
+    "coordenadas": {"lat": -5.8455, "lng": -35.2188}
+  },
+  {
+    "id": 151,
+    "nome": "Eletroposto Extremoz Centro",
+    "endereco": "Rua Pedro Vasconcelos, s/n, Centro, Extremoz - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 315.2,
+    "coordenadas": {"lat": -5.7055, "lng": -35.3012}
+  },
+  {
+    "id": 152,
+    "nome": "Posto Shell - Macaíba (Acesso BR-304)",
+    "endereco": "Rodovia BR-304, Km 2, Macaíba - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 305.8,
+    "coordenadas": {"lat": -5.8552, "lng": -35.3512}
+  },
+  {
+    "id": 153,
+    "nome": "UFRN - Eletroposto Reitoria",
+    "endereco": "Campus Universitário, s/n, Lagoa Nova, Natal - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 290.5,
+    "coordenadas": {"lat": -5.8415, "lng": -35.2025}
+  },
+  {
+    "id": 154,
+    "nome": "Posto Ipiranga - Neópolis",
+    "endereco": "Av. Ayrton Senna, 1200, Neópolis, Natal - RN",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 283.1,
+    "coordenadas": {"lat": -5.8612, "lng": -35.2085}
+  },
+  {
+    "id": 155,
+    "nome": "Assaí Atacadista - Natal BR-101",
+    "endereco": "Rodovia BR-101, s/n, Neópolis, Natal - RN",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 284.5,
+    "coordenadas": {"lat": -5.8585, "lng": -35.2122}
+  },
+  {
+    "id": 156,
+    "nome": "Posto Shell - Capim Macio",
+    "endereco": "Av. Eng. Roberto Freire, 1500, Capim Macio, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 288.7,
+    "coordenadas": {"lat": -5.8512, "lng": -35.1955}
+  },
+  {
+    "id": 157,
+    "nome": "Posto BR - Cidade da Esperança",
+    "endereco": "Av. Cap. Mor Gouveia, 2000, Natal - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 296.4,
+    "coordenadas": {"lat": -5.8215, "lng": -35.2412}
+  },
+  {
+    "id": 158,
+    "nome": "Carrefour Natal",
+    "endereco": "Rodovia BR-101 Norte, s/n, Candelária, Natal - RN",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 289.1,
+    "coordenadas": {"lat": -5.8312, "lng": -35.2155}
+  },
+  {
+    "id": 159,
+    "nome": "Posto Ipiranga - Morro Branco",
+    "endereco": "Av. Xavier da Silveira, 300, Nova Descoberta, Natal - RN",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 292.8,
+    "coordenadas": {"lat": -5.8155, "lng": -35.1985}
+  },
+  {
+    "id": 160,
+    "nome": "Ferreira Costa Natal",
+    "endereco": "Av. Eng. Roberto Freire, 142, Ponta Negra, Natal - RN",
+    "vagas_disponiveis": 6,
+    "vagas_totais": 8,
+    "potencia_kw": 22,
+    "distancia_km": 285.2,
+    "coordenadas": {"lat": -5.8655, "lng": -35.1888}
+  },
+  {
+    "id": 161,
+    "nome": "Posto Shell - Quintas",
+    "endereco": "Rua Dr. Mário Negócio, 1200, Quintas, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 299.1,
+    "coordenadas": {"lat": -5.7912, "lng": -35.2312}
+  },
+  {
+    "id": 162,
+    "nome": "Eletroposto Lagoa Nova - Central",
+    "endereco": "Rua São José, s/n, Lagoa Nova, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 293.4,
+    "coordenadas": {"lat": -5.8088, "lng": -35.2122}
+  },
+  {
+    "id": 163,
+    "nome": "Posto BR - Petrópolis",
+    "endereco": "Av. Hermes da Fonseca, 800, Petrópolis, Natal - RN",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 295.7,
+    "coordenadas": {"lat": -5.7855, "lng": -35.1982}
+  },
+  {
+    "id": 164,
+    "nome": "Sam's Club Natal",
+    "endereco": "Av. Sen. Salgado Filho, 2190, Natal - RN",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 289.8,
+    "coordenadas": {"lat": -5.8345, "lng": -35.2132}
+  },
+  {
+    "id": 165,
+    "nome": "Posto Shell - Igapó",
+    "endereco": "Av. Tomaz Landim, 500, Igapó, Natal - RN",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 303.5,
+    "coordenadas": {"lat": -5.7612, "lng": -35.2515}
+  },
+  {
+    "id": 166,
+    "nome": "Posto Ipiranga - Parque dos Coqueiros",
+    "endereco": "Av. das Fronteiras, s/n, Nossa Sra. da Apresentação, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 307.2,
+    "coordenadas": {"lat": -5.7415, "lng": -35.2718}
+  },
+  {
+    "id": 167,
+    "nome": "Shopping Cidade Jardim",
+    "endereco": "Av. Eng. Roberto Freire, 2920, Capim Macio, Natal - RN",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 287.1,
+    "coordenadas": {"lat": -5.8555, "lng": -35.2012}
+  },
+  {
+    "id": 168,
+    "nome": "Posto Shell - Emaús",
+    "endereco": "Rodovia BR-101 Norte, Km 98, Emaús, Parnamirim - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 281.4,
+    "coordenadas": {"lat": -5.8915, "lng": -35.2415}
+  },
+  {
+    "id": 169,
+    "nome": "Midway Mall - Piso E4",
+    "endereco": "Av. Bernardo Vieira, 3775, Tirol, Natal - RN",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 292.5,
+    "coordenadas": {"lat": -5.8118, "lng": -35.2055}
+  },
+  {
+    "id": 170,
+    "nome": "Posto BR - Ponta Negra Sul",
+    "endereco": "Rua Engenheiro Roberto Freire, 5000, Ponta Negra, Natal - RN",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 284.1,
+    "coordenadas": {"lat": -5.8855, "lng": -35.1712}
+  },
+  {
+    "id": 171,
+    "nome": "Posto Shell - Prazeres (Saída Sul)",
+    "endereco": "Av. Dr. Júlio Maranhão, 1000, Jaboatão - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 15.4,
+    "coordenadas": {"lat": -8.1615, "lng": -34.9218}
+  },
+  {
+    "id": 172,
+    "nome": "Posto Ipiranga - Ponte dos Carvalhos",
+    "endereco": "Rodovia BR-101 Sul, Km 28, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 24.2,
+    "coordenadas": {"lat": -8.2312, "lng": -34.9515}
+  },
+  {
+    "id": 173,
+    "nome": "Shopping Costa Dourada - Estacionamento Frontal",
+    "endereco": "Rodovia PE-60, s/n, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 32.8,
+    "coordenadas": {"lat": -8.2885, "lng": -35.0322}
+  },
+  {
+    "id": 174,
+    "nome": "Posto BR - Ipojuca Centro",
+    "endereco": "Rodovia PE-60, Km 15, Ipojuca - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 48.5,
+    "coordenadas": {"lat": -8.3985, "lng": -35.0612}
+  },
+  {
+    "id": 175,
+    "nome": "Eletroposto Porto de Galinhas - Vila",
+    "endereco": "Rua Esperança, s/n, Porto de Galinhas, Ipojuca - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 60.2,
+    "coordenadas": {"lat": -8.5015, "lng": -35.0025}
+  },
+  {
+    "id": 176,
+    "nome": "Posto Shell - Sirinhaém",
+    "endereco": "Rodovia PE-60, Km 55, Sirinhaém - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 75.4,
+    "coordenadas": {"lat": -8.5912, "lng": -35.1185}
+  },
+  {
+    "id": 177,
+    "nome": "Posto Ipiranga - Rio Formoso",
+    "endereco": "Rodovia PE-60, s/n, Rio Formoso - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 88.7,
+    "coordenadas": {"lat": -8.6655, "lng": -35.1612}
+  },
+  {
+    "id": 178,
+    "nome": "Posto BR - Tamandaré (Entrada)",
+    "endereco": "Rodovia PE-076, s/n, Tamandaré - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 105.1,
+    "coordenadas": {"lat": -8.7512, "lng": -35.1215}
+  },
+  {
+    "id": 179,
+    "nome": "Posto Shell - Barreiros",
+    "endereco": "Rodovia PE-60, Centro, Barreiros - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 112.4,
+    "coordenadas": {"lat": -8.8185, "lng": -35.1912}
+  },
+  {
+    "id": 180,
+    "nome": "Posto Ipiranga - São José da Coroa Grande",
+    "endereco": "Rodovia PE-60, Km 110, São José da Coroa Grande - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 122.8,
+    "coordenadas": {"lat": -8.8955, "lng": -35.1485}
+  },
+  {
+    "id": 181,
+    "nome": "Eletroposto Maragogi - Orla",
+    "endereco": "Av. Sen. Arnon de Melo, s/n, Maragogi - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 135.2,
+    "coordenadas": {"lat": -9.0122, "lng": -35.2215}
+  },
+  {
+    "id": 182,
+    "nome": "Posto BR - Japaratinga",
+    "endereco": "Rodovia AL-101 Norte, Japaratinga - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 145.7,
+    "coordenadas": {"lat": -9.0915, "lng": -35.2612}
+  },
+  {
+    "id": 183,
+    "nome": "Posto Shell - Porto Calvo",
+    "endereco": "Rodovia AL-101, s/n, Porto Calvo - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 162.4,
+    "coordenadas": {"lat": -9.0455, "lng": -35.4018}
+  },
+  {
+    "id": 184,
+    "nome": "Posto Ipiranga - São Miguel dos Milagres",
+    "endereco": "Rodovia AL-101 Norte, s/n, São Miguel dos Milagres - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 180.1,
+    "coordenadas": {"lat": -9.2685, "lng": -35.3122}
+  },
+  {
+    "id": 185,
+    "nome": "Posto BR - Passo de Camaragibe",
+    "endereco": "Rodovia AL-101, Passo de Camaragibe - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 192.5,
+    "coordenadas": {"lat": -9.2312, "lng": -35.4912}
+  },
+  {
+    "id": 186,
+    "nome": "Posto Shell - Barra de Santo Antônio",
+    "endereco": "Rodovia AL-101 Norte, s/n, Barra de Santo Antônio - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 215.8,
+    "coordenadas": {"lat": -9.4015, "lng": -35.5085}
+  },
+  {
+    "id": 187,
+    "nome": "Parque Shopping Maceió",
+    "endereco": "Av. Comendador Gustavo Paiva, 5945, Cruz das Almas, Maceió - AL",
+    "vagas_disponiveis": 6,
+    "vagas_totais": 10,
+    "potencia_kw": 22,
+    "distancia_km": 252.1,
+    "coordenadas": {"lat": -9.6212, "lng": -35.6985}
+  },
+  {
+    "id": 188,
+    "nome": "Posto Ipiranga - Jatiúca",
+    "endereco": "Av. Álvaro Otacílio, 500, Jatiúca, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 255.4,
+    "coordenadas": {"lat": -9.6515, "lng": -35.7012}
+  },
+  {
+    "id": 189,
+    "nome": "Maceió Shopping",
+    "endereco": "Av. Comendador Gustavo Paiva, 2990, Mangabeiras, Maceió - AL",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 6,
+    "potencia_kw": 22,
+    "distancia_km": 256.8,
+    "coordenadas": {"lat": -9.6455, "lng": -35.7118}
+  },
+  {
+    "id": 190,
+    "nome": "Posto Shell - Ponta Verde",
+    "endereco": "Rua Engenheiro Mario de Gusmão, 100, Ponta Verde, Maceió - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 258.2,
+    "coordenadas": {"lat": -9.6615, "lng": -35.7025}
+  },
+  {
+    "id": 191,
+    "nome": "Posto BR - Maceió Centro",
+    "endereco": "Av. Fernandes Lima, 1200, Farol, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 260.5,
+    "coordenadas": {"lat": -9.6482, "lng": -35.7312}
+  },
+  {
+    "id": 192,
+    "nome": "Shopping Pátio Maceió",
+    "endereco": "Av. Menino Marcelo, 3800, Cidade Universitária, Maceió - AL",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 270.4,
+    "coordenadas": {"lat": -9.5615, "lng": -35.7485}
+  },
+  {
+    "id": 193,
+    "nome": "Posto Shell - Aeroporto de Maceió",
+    "endereco": "Rodovia BR-104, s/n, Rio Largo - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 282.1,
+    "coordenadas": {"lat": -9.5185, "lng": -35.7912}
+  },
+  {
+    "id": 194,
+    "nome": "Posto Ipiranga - Tabuleiro",
+    "endereco": "Av. Durval de Góes Monteiro, 5000, Tabuleiro, Maceió - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 265.8,
+    "coordenadas": {"lat": -9.5912, "lng": -35.7615}
+  },
+  {
+    "id": 195,
+    "nome": "Eletroposto Marechal Deodoro",
+    "endereco": "Rodovia AL-101 Sul, s/n, Marechal Deodoro - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 278.4,
+    "coordenadas": {"lat": -9.7125, "lng": -35.8118}
+  },
+  {
+    "id": 196,
+    "nome": "Posto BR - Praia do Francês",
+    "endereco": "Rodovia AL-101 Sul, Km 12, Marechal Deodoro - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 275.1,
+    "coordenadas": {"lat": -9.7712, "lng": -35.8415}
+  },
+  {
+    "id": 197,
+    "nome": "Posto Shell - Barra de São Miguel",
+    "endereco": "Rodovia AL-101 Sul, Barra de São Miguel - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 288.5,
+    "coordenadas": {"lat": -9.8385, "lng": -35.9012}
+  },
+  {
+    "id": 198,
+    "nome": "Eletroposto UFAL - Campus A.C. Simões",
+    "endereco": "Av. Lourival Melo Mota, s/n, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 272.8,
+    "coordenadas": {"lat": -9.5555, "lng": -35.7725}
+  },
+  {
+    "id": 199,
+    "nome": "Posto Ipiranga - Pajuçara",
+    "endereco": "Av. Dr. Antônio Gouveia, 100, Pajuçara, Maceió - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 258.9,
+    "coordenadas": {"lat": -9.6685, "lng": -35.7112}
+  },
+  {
+    "id": 200,
+    "nome": "Unicompra Supermercados - Farol",
+    "endereco": "Av. Fernandes Lima, 2500, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 3,
+    "potencia_kw": 11,
+    "distancia_km": 262.1,
+    "coordenadas": {"lat": -9.6385, "lng": -35.7418}
+  },
+  {
+    "id": 201,
+    "nome": "Posto Shell - Escada (BR-101)",
+    "endereco": "Rodovia BR-101 Sul, Km 150, Escada - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 68.5,
+    "coordenadas": {"lat": -8.3585, "lng": -35.2212}
+  },
+  {
+    "id": 202,
+    "nome": "Posto BR - Palmares",
+    "endereco": "Rodovia BR-101 Sul, s/n, Palmares - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 118.4,
+    "coordenadas": {"lat": -8.6815, "lng": -35.5912}
+  },
+  {
+    "id": 203,
+    "nome": "Posto Ipiranga - Xexéu",
+    "endereco": "Rodovia BR-101 Sul, Xexéu - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 138.2,
+    "coordenadas": {"lat": -8.8122, "lng": -35.6215}
+  },
+  {
+    "id": 204,
+    "nome": "Posto Shell - Novo Lino (Divisa)",
+    "endereco": "Rodovia BR-101, Novo Lino - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 155.0,
+    "coordenadas": {"lat": -8.9215, "lng": -35.6518}
+  },
+  {
+    "id": 205,
+    "nome": "Posto BR - Joaquim Gomes",
+    "endereco": "Rodovia BR-101, Km 30, Joaquim Gomes - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 182.5,
+    "coordenadas": {"lat": -9.1412, "lng": -35.7512}
+  },
+  {
+    "id": 206,
+    "nome": "Posto Ipiranga - Messias",
+    "endereco": "Rodovia BR-101, Messias - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 235.1,
+    "coordenadas": {"lat": -9.3815, "lng": -35.8412}
+  },
+  {
+    "id": 207,
+    "nome": "Eletroposto Rio Largo Centro",
+    "endereco": "Rua da Intendência, s/n, Rio Largo - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 278.4,
+    "coordenadas": {"lat": -9.4812, "lng": -35.8518}
+  },
+  {
+    "id": 208,
+    "nome": "Assaí Maceió - Av. Menino Marcelo",
+    "endereco": "Av. Menino Marcelo, 1000, Maceió - AL",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 268.5,
+    "coordenadas": {"lat": -9.5715, "lng": -35.7312}
+  },
+  {
+    "id": 209,
+    "nome": "Posto Shell - Guaxuma",
+    "endereco": "Rodovia AL-101 Norte, Guaxuma, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 245.4,
+    "coordenadas": {"lat": -9.5712, "lng": -35.6618}
+  },
+  {
+    "id": 210,
+    "nome": "Posto BR - Jacarecica",
+    "endereco": "Av. Comendador Gustavo Paiva, s/n, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 251.2,
+    "coordenadas": {"lat": -9.6125, "lng": -35.6812}
+  },
+  {
+    "id": 211,
+    "nome": "Eletroposto Porto de Maceió",
+    "endereco": "Rua Sá e Albuquerque, Jaraguá, Maceió - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 259.5,
+    "coordenadas": {"lat": -9.6755, "lng": -35.7212}
+  },
+  {
+    "id": 212,
+    "nome": "Posto Ipiranga - Serraria",
+    "endereco": "Av. Menino Marcelo, 2500, Serraria, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 264.1,
+    "coordenadas": {"lat": -9.5985, "lng": -35.7118}
+  },
+  {
+    "id": 213,
+    "nome": "Posto Shell - Benedito Bentes",
+    "endereco": "Av. Cachoeira do Meirim, s/n, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 275.8,
+    "coordenadas": {"lat": -9.5415, "lng": -35.6912}
+  },
+  {
+    "id": 214,
+    "nome": "Big Bompreço - Antares",
+    "endereco": "Av. Menino Marcelo, s/n, Maceió - AL",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 11,
+    "distancia_km": 266.4,
+    "coordenadas": {"lat": -9.5855, "lng": -35.7218}
+  },
+  {
+    "id": 215,
+    "nome": "Posto BR - Santa Lúcia",
+    "endereco": "Av. Belmiro Amorim, s/n, Maceió - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 272.5,
+    "coordenadas": {"lat": -9.5655, "lng": -35.7512}
+  },
+  {
+    "id": 216,
+    "nome": "Eletroposto Satuba Centro",
+    "endereco": "Rua Principal, s/n, Centro, Satuba - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 285.2,
+    "coordenadas": {"lat": -9.5612, "lng": -35.8215}
+  },
+  {
+    "id": 217,
+    "nome": "Posto Ipiranga - Pilar",
+    "endereco": "Rodovia BR-316, Pilar - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 305.4,
+    "coordenadas": {"lat": -9.5955, "lng": -35.9512}
+  },
+  {
+    "id": 218,
+    "nome": "Posto Shell - Atalaia",
+    "endereco": "Rodovia BR-316, Atalaia - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 315.8,
+    "coordenadas": {"lat": -9.5015, "lng": -36.0212}
+  },
+  {
+    "id": 219,
+    "nome": "Shopping Farol",
+    "endereco": "Av. Fernandes Lima, 2551, Farol, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 3,
+    "potencia_kw": 22,
+    "distancia_km": 261.8,
+    "coordenadas": {"lat": -9.6415, "lng": -35.7385}
+  },
+  {
+    "id": 220,
+    "nome": "Posto BR - Trapiche da Barra",
+    "endereco": "Av. Siqueira Campos, s/n, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 263.5,
+    "coordenadas": {"lat": -9.6785, "lng": -35.7512}
+  },{
+    "id": 221,
+    "nome": "Posto Shell - Marechal Deodoro (Trevo)",
+    "endereco": "Rodovia AL-101 Sul, Km 15, Marechal Deodoro - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 280.5,
+    "coordenadas": {"lat": -9.7155, "lng": -35.8212}
+  },
+  {
+    "id": 222,
+    "nome": "Posto Ipiranga - Barra de São Miguel (Entrada)",
+    "endereco": "Rodovia AL-101 Sul, s/n, Barra de São Miguel - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 290.4,
+    "coordenadas": {"lat": -9.8415, "lng": -35.9122}
+  },
+  {
+    "id": 223,
+    "nome": "Posto BR - Roteiro (Gunga Access)",
+    "endereco": "Rodovia AL-101 Sul, Roteiro - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 305.8,
+    "coordenadas": {"lat": -9.8955, "lng": -35.9512}
+  },
+  {
+    "id": 224,
+    "nome": "Posto Shell - Jequiá da Praia",
+    "endereco": "Rodovia AL-101 Sul, s/n, Jequiá da Praia - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 325.2,
+    "coordenadas": {"lat": -10.0055, "lng": -36.0215}
+  },
+  {
+    "id": 225,
+    "nome": "Posto Ipiranga - Coruripe Centro",
+    "endereco": "Av. Rotary, s/n, Centro, Coruripe - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 345.1,
+    "coordenadas": {"lat": -10.1215, "lng": -36.1785}
+  },
+  {
+    "id": 226,
+    "nome": "Posto BR - Feliz Deserto",
+    "endereco": "Rodovia AL-101 Sul, Feliz Deserto - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 372.4,
+    "coordenadas": {"lat": -10.2912, "lng": -36.3012}
+  },
+  {
+    "id": 227,
+    "nome": "Posto Shell - Penedo Orla",
+    "endereco": "Av. Beira Rio, s/n, Penedo - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 415.8,
+    "coordenadas": {"lat": -10.2955, "lng": -36.5815}
+  },
+  {
+    "id": 228,
+    "nome": "Posto Ipiranga - Igreja Nova (BR-101)",
+    "endereco": "Rodovia BR-101 Sul, Igreja Nova - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 435.1,
+    "coordenadas": {"lat": -10.1512, "lng": -36.6512}
+  },
+  {
+    "id": 229,
+    "nome": "Posto BR - Porto Real do Colégio",
+    "endereco": "Rodovia BR-101, s/n, Porto Real do Colégio - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 455.5,
+    "coordenadas": {"lat": -10.1855, "lng": -36.8412}
+  },
+  {
+    "id": 230,
+    "nome": "Posto Shell - Propriá (Divisa AL/SE)",
+    "endereco": "Rodovia BR-101 Sul, Propriá - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 460.2,
+    "coordenadas": {"lat": -10.2115, "lng": -36.8415}
+  },
+  {
+    "id": 231,
+    "nome": "Posto Ipiranga - Japaratuba",
+    "endereco": "Rodovia BR-101, Km 45, Japaratuba - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 495.8,
+    "coordenadas": {"lat": -10.5912, "lng": -36.9412}
+  },
+  {
+    "id": 232,
+    "nome": "Posto BR - Carmópolis",
+    "endereco": "Rodovia BR-101, Carmópolis - SE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 505.4,
+    "coordenadas": {"lat": -10.6515, "lng": -36.9912}
+  },
+  {
+    "id": 233,
+    "nome": "Shopping Prêmio - Socorro",
+    "endereco": "Av. Coletora A, s/n, Nossa Senhora do Socorro - SE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 535.2,
+    "coordenadas": {"lat": -10.8555, "lng": -37.1215}
+  },
+  {
+    "id": 234,
+    "nome": "Posto Shell - Aracaju Entrada",
+    "endereco": "Av. Tancredo Neves, 100, Aracaju - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 542.1,
+    "coordenadas": {"lat": -10.9212, "lng": -37.0715}
+  },
+  {
+    "id": 235,
+    "nome": "Shopping Jardins - Aracaju",
+    "endereco": "Av. Min. Geraldo Barreto Sobral, 215, Aracaju - SE",
+    "vagas_disponiveis": 5,
+    "vagas_totais": 8,
+    "potencia_kw": 22,
+    "distancia_km": 545.8,
+    "coordenadas": {"lat": -10.9415, "lng": -37.0655}
+  },
+  {
+    "id": 236,
+    "nome": "Posto Ipiranga - Atalaia Orla",
+    "endereco": "Av. Santos Dumont, s/n, Atalaia, Aracaju - SE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 552.4,
+    "coordenadas": {"lat": -10.9855, "lng": -37.0412}
+  },
+  {
+    "id": 237,
+    "nome": "Posto BR - Aracaju Centro",
+    "endereco": "Av. Beira Mar, 1200, Treze de Julho, Aracaju - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 548.1,
+    "coordenadas": {"lat": -10.9312, "lng": -37.0515}
+  },
+  {
+    "id": 238,
+    "nome": "Riomar Shopping Aracaju",
+    "endereco": "Av. Delmiro Gouveia, s/n, Coroa do Meio, Aracaju - SE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 549.7,
+    "coordenadas": {"lat": -10.9385, "lng": -37.0418}
+  },
+  {
+    "id": 239,
+    "nome": "Posto Shell - Distrito Industrial Aracaju",
+    "endereco": "Av. Adélia Franco, 3000, Aracaju - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 546.5,
+    "coordenadas": {"lat": -10.9482, "lng": -37.0755}
+  },
+  {
+    "id": 240,
+    "nome": "Eletroposto São Cristóvão Centro",
+    "endereco": "Praça Matriz, s/n, São Cristóvão - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 565.4,
+    "coordenadas": {"lat": -11.0155, "lng": -37.2112}
+  },
+  {
+    "id": 241,
+    "nome": "Posto BR - Muribeca",
+    "endereco": "Rodovia BR-101, Muribeca - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 482.1,
+    "coordenadas": {"lat": -10.4285, "lng": -36.8612}
+  },
+  {
+    "id": 242,
+    "nome": "Posto Ipiranga - Maruim",
+    "endereco": "Rodovia BR-101, Km 70, Maruim - SE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 522.4,
+    "coordenadas": {"lat": -10.7412, "lng": -37.0855}
+  },
+  {
+    "id": 243,
+    "nome": "Posto Shell - Barra dos Coqueiros",
+    "endereco": "Rodovia SE-100, Barra dos Coqueiros - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 550.8,
+    "coordenadas": {"lat": -10.9112, "lng": -37.0315}
+  },
+  {
+    "id": 244,
+    "nome": "Eletroposto UFS - Campus São Cristóvão",
+    "endereco": "Av. Marechal Rondon, s/n, São Cristóvão - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 540.5,
+    "coordenadas": {"lat": -10.9255, "lng": -37.1012}
+  },
+  {
+    "id": 245,
+    "nome": "Posto BR - Laranjeiras",
+    "endereco": "Rodovia BR-101 Norte, s/n, Laranjeiras - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 528.7,
+    "coordenadas": {"lat": -10.8212, "lng": -37.1712}
+  },
+  {
+    "id": 246,
+    "nome": "Posto Ipiranga - Estância (Acesso Sul)",
+    "endereco": "Rodovia BR-101 Sul, Estância - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 612.4,
+    "coordenadas": {"lat": -11.2612, "lng": -37.4312}
+  },
+  {
+    "id": 247,
+    "nome": "Eletroposto Praia do Saco",
+    "endereco": "Rodovia SE-100, Estância - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 635.8,
+    "coordenadas": {"lat": -11.4112, "lng": -37.3215}
+  },
+  {
+    "id": 248,
+    "nome": "Posto Shell - Umbaúba",
+    "endereco": "Rodovia BR-101, Umbaúba - SE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 645.1,
+    "coordenadas": {"lat": -11.3855, "lng": -37.6612}
+  },
+  {
+    "id": 249,
+    "nome": "Posto BR - Cristinápolis (Fronteira BA)",
+    "endereco": "Rodovia BR-101 Sul, Cristinápolis - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 665.2,
+    "coordenadas": {"lat": -11.4755, "lng": -37.7512}
+  },
+  {
+    "id": 250,
+    "nome": "Posto Ipiranga - Itabaiana Centro",
+    "endereco": "Av. Dr. Luiz Magalhães, s/n, Itabaiana - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 595.4,
+    "coordenadas": {"lat": -10.6855, "lng": -37.4212}
+  },
+  {
+    "id": 251,
+    "nome": "Posto Shell - Lagarto",
+    "endereco": "Rodovia SE-170, Lagarto - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 625.1,
+    "coordenadas": {"lat": -10.9155, "lng": -37.6612}
+  },
+  {
+    "id": 252,
+    "nome": "Ferreira Costa Aracaju",
+    "endereco": "Av. Tancredo Neves, 2695, Inácio Barbosa, Aracaju - SE",
+    "vagas_disponiveis": 8,
+    "vagas_totais": 10,
+    "potencia_kw": 22,
+    "distancia_km": 544.2,
+    "coordenadas": {"lat": -10.9415, "lng": -37.0812}
+  },
+  {
+    "id": 253,
+    "nome": "Aracaju Parque Shopping",
+    "endereco": "Av. João Rodrigues, 42, Industrial, Aracaju - SE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 546.1,
+    "coordenadas": {"lat": -10.8955, "lng": -37.0512}
+  },
+  {
+    "id": 254,
+    "nome": "Posto BR - Coroa do Meio",
+    "endereco": "Av. Santos Dumont, 500, Aracaju - SE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 551.4,
+    "coordenadas": {"lat": -10.9455, "lng": -37.0312}
+  },
+  {
+    "id": 255,
+    "nome": "Posto Ipiranga - Augusto Franco",
+    "endereco": "Av. Dr. José Tomaz D'Ávila Nabuco, s/n, Aracaju - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 11,
+    "distancia_km": 548.5,
+    "coordenadas": {"lat": -10.9655, "lng": -37.0712}
+  },
+  {
+    "id": 256,
+    "nome": "Supermercado GBarbosa - Jardins",
+    "endereco": "Av. Min. Geraldo Barreto Sobral, Aracaju - SE",
+    "vagas_disponiveis": 3,
+    "vagas_totais": 4,
+    "potencia_kw": 11,
+    "distancia_km": 546.2,
+    "coordenadas": {"lat": -10.9422, "lng": -37.0688}
+  },
+  {
+    "id": 257,
+    "nome": "Posto Shell - Hermes Fontes",
+    "endereco": "Av. Prf. Hermes Fontes, 1500, Aracaju - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 547.8,
+    "coordenadas": {"lat": -10.9355, "lng": -37.0612}
+  },
+  {
+    "id": 258,
+    "nome": "Posto BR - Siqueira Campos",
+    "endereco": "Rua Santa Catarina, s/n, Aracaju - SE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 545.1,
+    "coordenadas": {"lat": -10.9155, "lng": -37.0655}
+  },
+  {
+    "id": 259,
+    "nome": "Eletroposto Mercado Municipal Aracaju",
+    "endereco": "Av. Juca Barreto, s/n, Centro, Aracaju - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 548.9,
+    "coordenadas": {"lat": -10.9085, "lng": -37.0455}
+  },
+  {
+    "id": 260,
+    "nome": "Posto Ipiranga - Atalaia Nova",
+    "endereco": "Rodovia SE-100, Barra dos Coqueiros - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 553.2,
+    "coordenadas": {"lat": -10.9255, "lng": -37.0122}
+  },
+  {
+    "id": 261,
+    "nome": "Posto Shell - Cabo de Santo Agostinho (Centro)",
+    "endereco": "Rua Visconde de Pelotas, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 35.1,
+    "coordenadas": {"lat": -8.2855, "lng": -35.0312}
+  },
+  {
+    "id": 262,
+    "nome": "Eletroposto Gaibu Beach",
+    "endereco": "Av. Beira Mar, Gaibu, Cabo de Santo Agostinho - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 42.5,
+    "coordenadas": {"lat": -8.3312, "lng": -34.9515}
+  },
+  {
+    "id": 263,
+    "nome": "Posto BR - Suape Industrial",
+    "endereco": "Rodovia PE-60, Km 10, Ipojuca - PE",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 50,
+    "distancia_km": 45.8,
+    "coordenadas": {"lat": -8.3815, "lng": -34.9812}
+  },
+  {
+    "id": 264,
+    "nome": "Posto Ipiranga - Porto de Galinhas Entrance",
+    "endereco": "Rodovia PE-09, s/n, Ipojuca - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 58.2,
+    "coordenadas": {"lat": -8.4855, "lng": -35.0112}
+  },
+  {
+    "id": 265,
+    "nome": "Eletroposto Maracaípe",
+    "endereco": "Av. Beira Mar, Maracaípe, Ipojuca - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 62.4,
+    "coordenadas": {"lat": -8.5215, "lng": -35.0155}
+  },
+  {
+    "id": 266,
+    "nome": "Posto Shell - Sirinhaém (Sul)",
+    "endereco": "Rodovia PE-60, Sirinhaém - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 78.5,
+    "coordenadas": {"lat": -8.6112, "lng": -35.1215}
+  },
+  {
+    "id": 267,
+    "nome": "Pousada dos Carneiros - Eletroponto",
+    "endereco": "Via Litorânea, s/n, Tamandaré - PE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 7,
+    "distancia_km": 102.1,
+    "coordenadas": {"lat": -8.7215, "lng": -35.0812}
+  },
+  {
+    "id": 268,
+    "nome": "Posto BR - Tamandaré Centro",
+    "endereco": "Rua Leopoldino Lins, s/n, Tamandaré - PE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 104.5,
+    "coordenadas": {"lat": -8.7555, "lng": -35.1018}
+  },
+  {
+    "id": 269,
+    "nome": "Posto Ipiranga - Barreiros (Saída Sul)",
+    "endereco": "Rodovia PE-60, Barreiros - PE",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 115.2,
+    "coordenadas": {"lat": -8.8255, "lng": -35.2012}
+  },
+  {
+    "id": 270,
+    "nome": "Eletroposto Peroba Beach",
+    "endereco": "Rodovia AL-101 Norte, Maragogi - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 128.4,
+    "coordenadas": {"lat": -8.9215, "lng": -35.1612}
+  },
+  {
+    "id": 271,
+    "nome": "Posto Shell - Maragogi Centro",
+    "endereco": "Av. Sen. Arnon de Melo, Maragogi - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 134.1,
+    "coordenadas": {"lat": -9.0112, "lng": -35.2215}
+  },
+  {
+    "id": 272,
+    "nome": "Posto BR - São Bento (Maragogi)",
+    "endereco": "Rodovia AL-101 Norte, Maragogi - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 138.5,
+    "coordenadas": {"lat": -9.0415, "lng": -35.2412}
+  },
+  {
+    "id": 273,
+    "nome": "Eletroposto Japaratinga Orla",
+    "endereco": "Rua Beira Mar, Japaratinga - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 146.2,
+    "coordenadas": {"lat": -9.0955, "lng": -35.2655}
+  },
+  {
+    "id": 274,
+    "nome": "Posto Ipiranga - Porto de Pedras",
+    "endereco": "Rodovia AL-101 Norte, Porto de Pedras - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 165.1,
+    "coordenadas": {"lat": -9.1555, "lng": -35.3012}
+  },
+  {
+    "id": 275,
+    "nome": "Eletroposto Tatuamunha",
+    "endereco": "Rodovia AL-101 Norte, Porto de Pedras - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 172.4,
+    "coordenadas": {"lat": -9.2012, "lng": -35.3215}
+  },
+  {
+    "id": 276,
+    "nome": "Posto Shell - São Miguel dos Milagres (Centro)",
+    "endereco": "Rodovia AL-101 Norte, Milagres - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 182.8,
+    "coordenadas": {"lat": -9.2615, "lng": -35.3185}
+  },
+  {
+    "id": 277,
+    "nome": "Eletroposto Barra de Camaragibe",
+    "endereco": "Rodovia AL-101, Passo de Camaragibe - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 195.1,
+    "coordenadas": {"lat": -9.2812, "lng": -35.4112}
+  },
+  {
+    "id": 278,
+    "nome": "Posto BR - Matriz de Camaragibe",
+    "endereco": "Av. Central, s/n, Matriz de Camaragibe - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 202.5,
+    "coordenadas": {"lat": -9.1512, "lng": -35.5312}
+  },
+  {
+    "id": 279,
+    "nome": "Posto Ipiranga - Paripueira",
+    "endereco": "Rodovia AL-101 Norte, Paripueira - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 232.1,
+    "coordenadas": {"lat": -9.4755, "lng": -35.5512}
+  },
+  {
+    "id": 280,
+    "nome": "Posto Shell - Ipioca",
+    "endereco": "Rodovia AL-101 Norte, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 242.4,
+    "coordenadas": {"lat": -9.5155, "lng": -35.5912}
+  },
+  {
+    "id": 281,
+    "nome": "Posto BR - Praia da Avenida",
+    "endereco": "Av. Assis Chateaubriand, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 262.1,
+    "coordenadas": {"lat": -9.6712, "lng": -35.7415}
+  },
+  {
+    "id": 282,
+    "nome": "Eletroposto Jaraguá Histórico",
+    "endereco": "Av. da Paz, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 260.4,
+    "coordenadas": {"lat": -9.6755, "lng": -35.7312}
+  },
+  {
+    "id": 283,
+    "nome": "Posto Ipiranga - Rotary Club Maceió",
+    "endereco": "Av. Rotary, s/n, Farol, Maceió - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 261.8,
+    "coordenadas": {"lat": -9.6412, "lng": -35.7288}
+  },
+  {
+    "id": 284,
+    "nome": "Posto Shell - Via Expressa Maceió",
+    "endereco": "Av. Menino Marcelo, 500, Maceió - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 266.5,
+    "coordenadas": {"lat": -9.5815, "lng": -35.7212}
+  },
+  {
+    "id": 285,
+    "nome": "Posto BR - Eustáquio Gomes",
+    "endereco": "Av. Dr. Fábio Wanderley, s/n, Maceió - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 272.8,
+    "coordenadas": {"lat": -9.5412, "lng": -35.7815}
+  },
+  {
+    "id": 286,
+    "nome": "Eletroposto Pilar Orla",
+    "endereco": "Av. Dr. Otacílio Cavalcante, Pilar - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 7,
+    "distancia_km": 302.1,
+    "coordenadas": {"lat": -9.5955, "lng": -35.9612}
+  },
+  {
+    "id": 287,
+    "nome": "Posto Ipiranga - Atalaia (BR-316)",
+    "endereco": "Rodovia BR-316, Atalaia - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 318.5,
+    "coordenadas": {"lat": -9.5115, "lng": -36.0112}
+  },
+  {
+    "id": 288,
+    "nome": "Posto Shell - São Miguel dos Campos",
+    "endereco": "Rodovia BR-101, São Miguel dos Campos - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 325.4,
+    "coordenadas": {"lat": -9.7812, "lng": -36.0855}
+  },
+  {
+    "id": 289,
+    "nome": "Posto BR - Campo Alegre",
+    "endereco": "Rodovia BR-101, Campo Alegre - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 348.1,
+    "coordenadas": {"lat": -9.7815, "lng": -36.3512}
+  },
+  {
+    "id": 290,
+    "nome": "Posto Ipiranga - Teotônio Vilela",
+    "endereco": "Rodovia BR-101, Teotônio Vilela - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 365.2,
+    "coordenadas": {"lat": -9.9015, "lng": -36.3515}
+  },
+  {
+    "id": 291,
+    "nome": "Posto Shell - Junqueiro",
+    "endereco": "Rodovia BR-101, Junqueiro - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 382.4,
+    "coordenadas": {"lat": -9.9215, "lng": -36.4812}
+  },
+  {
+    "id": 292,
+    "nome": "Eletroposto Arapiraca - Centro",
+    "endereco": "Av. Dep. Ceci Cunha, s/n, Arapiraca - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 412.1,
+    "coordenadas": {"lat": -9.7555, "lng": -36.6512}
+  },
+  {
+    "id": 293,
+    "nome": "Arapiraca Garden Shopping",
+    "endereco": "Rua Vicente Nunes de Oliveira, s/n, Arapiraca - AL",
+    "vagas_disponiveis": 4,
+    "vagas_totais": 4,
+    "potencia_kw": 22,
+    "distancia_km": 415.5,
+    "coordenadas": {"lat": -9.7612, "lng": -36.6618}
+  },
+  {
+    "id": 294,
+    "nome": "Posto BR - Arapiraca Saída Palmeira",
+    "endereco": "Rodovia AL-115, Arapiraca - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 418.7,
+    "coordenadas": {"lat": -9.7415, "lng": -36.6412}
+  },
+  {
+    "id": 295,
+    "nome": "Posto Shell - Palmeira dos Índios",
+    "endereco": "Av. Vieira de Brito, s/n, Palmeira dos Índios - AL",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 452.1,
+    "coordenadas": {"lat": -9.4112, "lng": -36.6312}
+  },
+  {
+    "id": 296,
+    "nome": "Posto Ipiranga - Santana do Ipanema",
+    "endereco": "Rodovia BR-316, Santana do Ipanema - AL",
+    "vagas_disponiveis": 0,
+    "vagas_totais": 1,
+    "potencia_kw": 22,
+    "distancia_km": 525.4,
+    "coordenadas": {"lat": -9.3615, "lng": -37.2412}
+  },
+  {
+    "id": 297,
+    "nome": "Posto Shell - Delmiro Gouveia",
+    "endereco": "Av. Presidente Castelo Branco, s/n, Delmiro Gouveia - AL",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 605.1,
+    "coordenadas": {"lat": -9.3885, "lng": -37.9912}
+  },
+  {
+    "id": 298,
+    "nome": "Eletroposto Canindé de São Francisco",
+    "endereco": "Rodovia SE-230, Canindé de São Francisco - SE",
+    "vagas_disponiveis": 1,
+    "vagas_totais": 1,
+    "potencia_kw": 11,
+    "distancia_km": 625.8,
+    "coordenadas": {"lat": -9.6415, "lng": -37.7812}
+  },
+  {
+    "id": 299,
+    "nome": "Posto BR - Paulo Afonso (Fronteira)",
+    "endereco": "Av. Apolônio Sales, s/n, Paulo Afonso - BA",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 50,
+    "distancia_km": 615.2,
+    "coordenadas": {"lat": -9.4085, "lng": -38.2112}
+  },
+  {
+    "id": 300,
+    "nome": "Eletroposto Fim da Rota - Aracaju Sul",
+    "endereco": "Av. Inácio Barbosa, s/n, Mosqueiro, Aracaju - SE",
+    "vagas_disponiveis": 2,
+    "vagas_totais": 2,
+    "potencia_kw": 22,
+    "distancia_km": 562.4,
+    "coordenadas": {"lat": -11.0515, "lng": -37.1212}
+  }
+
+
+
+
+            
+]

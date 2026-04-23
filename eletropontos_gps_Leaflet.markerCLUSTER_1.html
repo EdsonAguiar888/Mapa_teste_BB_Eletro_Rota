@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>EletroRota Recife - JSON Híbrido</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+    <style>
+        body { margin: 0; display: flex; font-family: sans-serif; height: 100vh; background: #121212; }
+        #sidebar { width: 350px; background: #1a252f; color: white; padding: 20px; z-index: 1000; box-sizing: border-box; }
+        #map { flex-grow: 1; }
+        .btn-otimizar { background: #27ae60; color: white; border: none; padding: 12px; width: 100%; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        .card { background: #2c3e50; padding: 15px; border-radius: 8px; margin-top: 15px; border-left: 4px solid #27ae60; }
+        #status-gps { font-size: 12px; color: #bdc3c7; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <div id="sidebar">
+        <h2>⚡ Recife EV</h2>
+        <div id="status-gps">📡 Sincronizando base de dados...</div>
+        <button class="btn-otimizar" onclick="algoritmoOtimizacao()">🚀 Otimizar Melhor Rota</button>
+        <div id="dados-ponto" class="card">Aguardando comando...</div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+    <script>
+        let map, clusters, routingControl, marcadorUsuario;
+        let minhaPosicao = [-8.0597, -34.8742];
+        let eletropostosJSON = [];
+
+        async function carregarDadosEIniciar() {
+            try {
+                const resposta = await fetch('pontos.json');
+                if (!resposta.ok) throw new Error("Erro ao carregar pontos.json");
+                eletropostosJSON = await resposta.json();
+                
+                // Normalização: Ajusta os dados para um formato único antes de começar
+                padronizarDados();
+                
+                init(); 
+            } catch (erro) {
+                console.error(erro);
+                document.getElementById('status-gps').innerHTML = "❌ Erro no JSON";
+            }
+        }
+
+        // --- NOVO: FUNÇÃO DE PADRONIZAÇÃO ---
+        function padronizarDados() {
+            eletropostosJSON = eletropostosJSON.map(ponto => {
+                // Se estiver no formato aninhado (coordenadas.lat), move para o nível principal
+                if (ponto.coordenadas) {
+                    ponto.lat = ponto.coordenadas.lat;
+                    ponto.lng = ponto.coordenadas.lng;
+                }
+                
+                // Padroniza a propriedade de potência
+                if (ponto.potencia_kw !== undefined) {
+                    ponto.potencia = ponto.potencia_kw;
+                }
+
+                return ponto;
+            });
+            console.log("Dados padronizados:", eletropostosJSON);
+        }
+
+        function init() {
+            map = L.map('map').setView(minhaPosicao, 13);
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+
+            clusters = L.markerClusterGroup();
+
+            eletropostosJSON.forEach(ponto => {
+                if (ponto.lat && ponto.lng) {
+                    const marcador = L.marker([ponto.lat, ponto.lng])
+                                      .bindPopup(`<b>${ponto.nome}</b><br>Potência: ${ponto.potencia}kW`);
+                    clusters.addLayer(marcador);
+                }
+            });
+
+            map.addLayer(clusters);
+            configurarGPS();
+        }
+
+        function configurarGPS() {
+            if ("geolocation" in navigator) {
+                navigator.geolocation.watchPosition((pos) => {
+                    minhaPosicao = [pos.coords.latitude, pos.coords.longitude];
+                    document.getElementById('status-gps').innerHTML = "✅ GPS Online";
+                    atualizarMarcadorUsuario(minhaPosicao);
+                }, null, { enableHighAccuracy: true });
+            }
+        }
+
+        function atualizarMarcadorUsuario(pos) {
+            if (marcadorUsuario) {
+                marcadorUsuario.setLatLng(pos);
+            } else {
+                const iconUser = L.icon({
+                    iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-red.png',
+                    iconSize: [25, 41], iconAnchor: [12, 41]
+                });
+                marcadorUsuario = L.marker(pos, { icon: iconUser }).addTo(map);
+            }
+        }
+
+        function algoritmoOtimizacao() {
+            if (eletropostosJSON.length === 0) return;
+
+            const userLatLng = L.latLng(minhaPosicao[0], minhaPosicao[1]);
+
+            // Agora todos os pontos têm .lat, .lng e .potencia graças à padronização!
+            const melhor = eletropostosJSON.reduce((prev, curr) => {
+                const distPrev = userLatLng.distanceTo(L.latLng(prev.lat, prev.lng)) / 1000;
+                const distCurr = userLatLng.distanceTo(L.latLng(curr.lat, curr.lng)) / 1000;
+                
+                const scorePrev = prev.potencia / (distPrev + 0.1);
+                const scoreCurr = curr.potencia / (distCurr + 0.1);
+                
+                return (scoreCurr > scorePrev) ? curr : prev;
+            });
+
+            tracarRota(melhor.lat, melhor.lng);
+            document.getElementById('dados-ponto').innerHTML = `
+                <b>🏆 Recomendado:</b> ${melhor.nome}<br>
+                ⚡ Potência: ${melhor.potencia}kW<br>
+                📍 Distância: ${(userLatLng.distanceTo(L.latLng(melhor.lat, melhor.lng))/1000).toFixed(2)} km
+            `;
+        }
+
+        function tracarRota(lat, lng) {
+            if (routingControl) map.removeControl(routingControl);
+            routingControl = L.Routing.control({
+                waypoints: [L.latLng(minhaPosicao[0], minhaPosicao[1]), L.latLng(lat, lng)],
+                lineOptions: { styles: [{color: '#27ae60', weight: 6}] },
+                createMarker: function() { return null; }
+            }).addTo(map);
+        }
+
+        window.onload = carregarDadosEIniciar;
+    </script>
+</body>
+</html>

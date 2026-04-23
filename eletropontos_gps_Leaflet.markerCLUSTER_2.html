@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>EletroRota Recife - Cluster + Bateria</title>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" />
+    
+    <style>
+        body { margin: 0; display: flex; font-family: 'Segoe UI', sans-serif; height: 100vh; background: #121212; }
+        #sidebar { width: 350px; background: #1a252f; color: white; padding: 20px; z-index: 1000; box-sizing: border-box; overflow-y: auto; }
+        #map { flex-grow: 1; }
+        
+        .control-group { margin-bottom: 20px; background: #2c3e50; padding: 15px; border-radius: 8px; }
+        label { display: block; margin-bottom: 10px; font-weight: bold; color: #bdc3c7; }
+        
+        .slider { width: 100%; cursor: pointer; accent-color: #27ae60; }
+        .bateria-status { font-size: 24px; font-weight: bold; text-align: center; margin-top: 5px; }
+        
+        .btn-otimizar { background: #27ae60; color: white; border: none; padding: 15px; width: 100%; border-radius: 5px; cursor: pointer; font-weight: bold; font-size: 16px; }
+        .btn-otimizar:hover { background: #2ecc71; }
+        
+        .card { background: #2c3e50; padding: 15px; border-radius: 8px; margin-top: 15px; border-left: 4px solid #27ae60; }
+        #status-gps { font-size: 11px; color: #7f8c8d; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <div id="sidebar">
+        <h2>⚡ Recife EV</h2>
+        <div id="status-gps">📡 Sincronizando dados...</div>
+
+        <div class="control-group">
+            <label>Carga do Veículo: <span id="valor-bateria">20</span>%</label>
+            <input type="range" min="1" max="100" value="20" class="slider" id="input-bateria" oninput="atualizarInterfaceBateria(this.value)">
+            <div id="display-bateria" class="bateria-status" style="color: #e67e22;">20%</div>
+        </div>
+
+        <button class="btn-otimizar" onclick="algoritmoOtimizacao()">🚀 Otimizar Rota</button>
+        
+        <div id="dados-ponto" class="card">Ajuste o nível de bateria e otimize.</div>
+    </div>
+
+    <div id="map"></div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+    <script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.js"></script>
+
+    <script>
+        let map, clusters, routingControl, marcadorUsuario;
+        let minhaPosicao = [-8.0597, -34.8742];
+        let eletropostosJSON = [];
+
+        function atualizarInterfaceBateria(valor) {
+            document.getElementById('valor-bateria').innerText = valor;
+            const display = document.getElementById('display-bateria');
+            display.innerText = valor + "%";
+            display.style.color = valor > 50 ? "#2ecc71" : (valor > 20 ? "#f1c40f" : "#e74c3c");
+        }
+
+        async function carregarDadosEIniciar() {
+            try {
+                const resposta = await fetch('pontos.json');
+                const dadosBrutos = await resposta.json();
+                
+                // Padronização para aceitar os dois formatos de JSON
+                eletropostosJSON = dadosBrutos.map(ponto => {
+                    if (ponto.coordenadas) {
+                        ponto.lat = ponto.coordenadas.lat;
+                        ponto.lng = ponto.coordenadas.lng;
+                    }
+                    ponto.potencia = ponto.potencia || ponto.potencia_kw || 7;
+                    return ponto;
+                });
+
+                init(); 
+            } catch (erro) {
+                document.getElementById('status-gps').innerHTML = "❌ Erro ao carregar pontos.json";
+            }
+        }
+
+        function init() {
+            map = L.map('map').setView(minhaPosicao, 13);
+            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+
+            // REATIVANDO CLUSTERS
+            clusters = L.markerClusterGroup();
+
+            eletropostosJSON.forEach(ponto => {
+                if (ponto.lat && ponto.lng) {
+                    const marcador = L.marker([ponto.lat, ponto.lng])
+                                      .bindPopup(`<b>${ponto.nome}</b><br>Potência: ${ponto.potencia}kW`);
+                    clusters.addLayer(marcador);
+                }
+            });
+
+            map.addLayer(clusters);
+            configurarGPS();
+        }
+
+        function configurarGPS() {
+            if ("geolocation" in navigator) {
+                navigator.geolocation.watchPosition((pos) => {
+                    minhaPosicao = [pos.coords.latitude, pos.coords.longitude];
+                    document.getElementById('status-gps').innerHTML = "✅ GPS Ativo";
+                    atualizarMarcadorUsuario(minhaPosicao);
+                }, null, { enableHighAccuracy: true });
+            }
+        }
+
+        function atualizarMarcadorUsuario(pos) {
+            if (marcadorUsuario) {
+                marcadorUsuario.setLatLng(pos);
+            } else {
+                const iconUser = L.icon({
+                    iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-2x-red.png',
+                    iconSize: [25, 41], iconAnchor: [12, 41]
+                });
+                marcadorUsuario = L.marker(pos, { icon: iconUser }).addTo(map).bindPopup("Você");
+            }
+        }
+
+        function algoritmoOtimizacao() {
+            if (eletropostosJSON.length === 0) return;
+
+            const userLatLng = L.latLng(minhaPosicao[0], minhaPosicao[1]);
+            const nivelBateria = parseInt(document.getElementById('input-bateria').value);
+            const fatorEmergencia = nivelBateria <= 30 ? 4 : 1; 
+
+            const melhor = eletropostosJSON.reduce((prev, curr) => {
+                const dPrev = userLatLng.distanceTo(L.latLng(prev.lat, prev.lng)) / 1000;
+                const dCurr = userLatLng.distanceTo(L.latLng(curr.lat, curr.lng)) / 1000;
+                
+                const scorePrev = prev.potencia / Math.pow((dPrev + 0.1), fatorEmergencia);
+                const scoreCurr = curr.potencia / Math.pow((dCurr + 0.1), fatorEmergencia);
+                
+                return (scoreCurr > scorePrev) ? curr : prev;
+            });
+
+            tracarRota(melhor.lat, melhor.lng);
+            
+            document.getElementById('dados-ponto').innerHTML = `
+                <b>🏆 Recomendado:</b> ${melhor.nome}<br>
+                ⚡ Potência: ${melhor.potencia} kW<br>
+                📍 Distância: ${(userLatLng.distanceTo(L.latLng(melhor.lat, melhor.lng))/1000).toFixed(2)} km
+            `;
+        }
+
+        function tracarRota(lat, lng) {
+            if (routingControl) map.removeControl(routingControl);
+            routingControl = L.Routing.control({
+                waypoints: [L.latLng(minhaPosicao[0], minhaPosicao[1]), L.latLng(lat, lng)],
+                lineOptions: { styles: [{color: '#27ae60', weight: 6}] },
+                createMarker: function() { return null; },
+                addWaypoints: false
+            }).addTo(map);
+        }
+
+        window.onload = carregarDadosEIniciar;
+    </script>
+</body>
+</html>
